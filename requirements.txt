@@ -4,3 +4,8 @@ pyLDAvis
 nltk
 pandas
 numpy
+matplotlib
+scikit-learn
+bertopic
+sentence-transformers
+umap-learn
