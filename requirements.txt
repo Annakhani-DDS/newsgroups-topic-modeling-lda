@@ -1,0 +1,6 @@
+gensim
+spacy
+pyLDAvis
+nltk
+pandas
+numpy
